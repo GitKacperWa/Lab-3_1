@@ -11,12 +11,6 @@ public class Main {
   
     
     for(int i = 0; i < a; i++) {
-      System.out.println("*".repeat(5));
+      System.out.println("*".repeat(a));
     }
   }
-
-  // @Test
-  // void addition() {
-  //     assertEquals(2, 1 + 1);
-  // }
-}
